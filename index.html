@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Infografis Tingkat Penghunian Hotel di Kalimantan Barat 2020-2024
+    </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body class="text-gray-700">
+    <div class="container mx-auto p-4 sm:p-6 md:p-8">
+      <header class="text-center mb-12">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-gray-800 mb-2">
+          Tingkat Penghunian Kamar Hotel Bintang
+        </h1>
+        <h2 class="text-2xl md:text-3xl font-semibold text-[#00A0F0]">
+          Kalimantan Barat (2020 - 2024)
+        </h2>
+        <p class="max-w-3xl mx-auto text-gray-600 mt-4 text-base md:text-lg">
+          Sebuah analisis visual mengenai fluktuasi dan tren pemulihan industri
+          perhotelan di Kalimantan Barat selama periode lima tahun terakhir,
+          menyoroti dampak peristiwa eksternal dan pola musiman.
+        </p>
+      </header>
+
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <div class="stat-card border-[#F0A000]">
+          <h3 class="text-lg font-semibold text-gray-500 mb-2">
+            Okupansi Terendah
+          </h3>
+          <p class="text-5xl font-bold text-[#F0A000]">12.46%</p>
+          <p class="text-gray-500 mt-2">Mei 2020</p>
+        </div>
+        <div class="stat-card border-[#00F0B5]">
+          <h3 class="text-lg font-semibold text-gray-500 mb-2">
+            Okupansi Tertinggi
+          </h3>
+          <p class="text-5xl font-bold text-[#00F0B5]">61.01%</p>
+          <p class="text-gray-500 mt-2">Desember 2022</p>
+        </div>
+        <div class="stat-card border-[#00A0F0]">
+          <h3 class="text-lg font-semibold text-gray-500 mb-2">
+            Okupansi Terbaru
+          </h3>
+          <p class="text-5xl font-bold text-[#00A0F0]">51.98%</p>
+          <p class="text-gray-500 mt-2">Maret 2024</p>
+        </div>
+      </section>
+
+      <main class="space-y-12">
+        <div class="bg-white rounded-lg shadow-md p-4 md:p-6">
+          <h3
+            class="text-xl md:text-2xl font-bold text-gray-800 mb-2 text-center"
+          >
+            Tren Okupansi Bulanan (2020-2024)
+          </h3>
+          <p class="text-center text-gray-600 mb-6 max-w-4xl mx-auto">
+            Grafik ini memvisualisasikan perjalanan tingkat hunian kamar dari
+            bulan ke bulan. Terlihat jelas penurunan drastis pada awal 2020
+            akibat pandemi, diikuti oleh pemulihan yang fluktuatif namun
+            konsisten menuju level yang lebih stabil di tahun-tahun berikutnya.
+          </p>
+          <div class="chart-container">
+            <canvas id="monthlyTrendChart"></canvas>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div class="bg-white rounded-lg shadow-md p-4 md:p-6">
+            <h3
+              class="text-xl md:text-2xl font-bold text-gray-800 mb-2 text-center"
+            >
+              Rata-Rata Okupansi Tahunan
+            </h3>
+            <p class="text-center text-gray-600 mb-6">
+              Perbandingan kinerja tahunan menunjukkan gambaran pemulihan
+              industri secara makro. Tahun 2020 mencatatkan rata-rata terendah,
+              sementara setiap tahun berikutnya menunjukkan peningkatan
+              signifikan, menandakan resiliensi dan kebangkitan sektor
+              perhotelan.
+            </p>
+            <div
+              class="chart-container"
+              style="height: 400px; max-height: 450px"
+            >
+              <canvas id="annualAverageChart"></canvas>
+            </div>
+          </div>
+          <div class="bg-white rounded-lg shadow-md p-4 md:p-6">
+            <h3
+              class="text-xl md:text-2xl font-bold text-gray-800 mb-2 text-center"
+            >
+              Pola Okupansi Musiman
+            </h3>
+            <p class="text-center text-gray-600 mb-6">
+              Analisis musiman dari rata-rata okupansi bulanan selama periode
+              2020-2024. Pola ini mengindikasikan adanya puncak okupansi yang
+              cenderung terjadi pada akhir tahun (November-Desember), yang
+              kemungkinan besar didorong oleh musim liburan.
+            </p>
+            <div
+              class="chart-container"
+              style="height: 400px; max-height: 450px"
+            >
+              <canvas id="seasonalPatternChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="text-center mt-12 py-6 border-t border-gray-300">
+        <p class="text-gray-600">
+          Sumber Data: Badan Pusat Statistik (BPS) Kalimantan Barat.
+        </p>
+        <p class="text-sm text-gray-500">
+          Infografis dibuat pada 29 September 2025.
+        </p>
+      </footer>
+    </div>
+    <script src="assets/script.js"></script>
+  </body>
+</html>
